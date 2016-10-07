@@ -1,5 +1,9 @@
-Requirements Specification:
-----------------------------
-+ Describe, using detailed textual use cases, the tasks for using the application
-+ Each user story in the project description, describe a set of verifying tests. 
-+  A "surprise" change will be introduced after project part 2...
++plan major use cases and user stories that need to be done for project part 4
++what will be deffered for later
+
+--------------------------------------
+RUBRIC SPECIFICATION:
+--------------------------------------
+Clear planning.
+Realistic / Achievable
+--------------------------------------
