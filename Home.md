@@ -1,11 +1,11 @@
 # Project Part 2
 DUE: FRIDAY, OCTOBER 15th
 
-### 1.Leo cell #'s
+### 1.Leo cell (780) 982 0605
 ### 2.Willy (778) 996-3566
 ### 3.Victora (780) 934-4702
 ### 4.Roy (780) 802-6953 call me after 15th
-### 5.Angus
+### 5.Angus (206) 571-4768
 
 RUBRIC SPECIFICATION:
 ------------------------------------
