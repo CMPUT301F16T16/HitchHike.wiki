@@ -1,4 +1,4 @@
-# Project Part 2 -- Requirements Analysis, Prototyping, Project Plan
+# Project Part 2
 DUE: FRIDAY, OCTOBER 15th
 
 ### 1.Leo cell #'s
