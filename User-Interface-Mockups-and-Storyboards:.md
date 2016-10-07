@@ -6,8 +6,8 @@ User Interface Mockup and Storyboard:
 1. Diagram the layout of your main user interface and major dialouges with:
     * comments describing important elements
     * provide one storyboard sequence for a non-trivial but coherent scenario of using your application with:
-     *transitions between different states of the user interface
-     * provide one storyboard sequence for a non-trivial but coherent scenario of using your application
+    * transitions between different states of the user interface
+    * provide one storyboard sequence for a non-trivial but coherent scenario of using your application
 
 --------------------------------------
 RUBRIC SPECIFICATION:
