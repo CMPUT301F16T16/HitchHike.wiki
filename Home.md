@@ -4,7 +4,7 @@ DUE: FRIDAY, OCTOBER 15th
 ### 1.Leo cell #'s
 ### 2.Willy (778) 996-3566
 ### 3.Victory
-### 4.Roy
+### 4.Roy (780) 802-6953 call me after 15th
 ### 5.Angus
 
 RUBRIC SPECIFICATION:
