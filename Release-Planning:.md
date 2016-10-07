@@ -6,4 +6,3 @@ RUBRIC SPECIFICATION:
 --------------------------------------
 * Clear planning.
 * Realistic / Achievable
---------------------------------------
