@@ -20,3 +20,7 @@ RUBRIC SPECIFICATION:
 **Driver** One who uses the application and drives the Rider from one location to the next  
 
 **Requests** The Rider asking for a ride from a Driver
+
+**Fare** The price of the ride 
+
+
