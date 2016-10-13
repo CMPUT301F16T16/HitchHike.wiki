@@ -21,6 +21,6 @@ RUBRIC SPECIFICATION:
 
 **Requests** The Rider asking for a ride from a Driver
 
-**Fare** The price of the ride 
+**Fare** The price of the ride in which the Driver and Rider both agree on
 
 
