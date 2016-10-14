@@ -9,8 +9,8 @@ DUE: FRIDAY, OCTOBER 15th
 
 ====================================
 PLAN:
-### 1. Storyboarding + UI mockup
+### 1. Use CasesStoryboarding + UI mockup
 ### 2. Test Cases
-### 3. Use Cases
+### 3. Storyboarding + UI mockup
 ### 4. Glossary
 ### 5. Finish wiki pages
