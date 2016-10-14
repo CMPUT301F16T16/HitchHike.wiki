@@ -44,6 +44,4 @@ USE CASE
 
 The application is able to use their current Geo-location to help in setting the Location.
 
-**Geo-location** Geolocation is the wireless detection of the physical location of a remote device. It refers to the 
-
-physical location itself.
+**Geo-location** Geolocation is the wireless detection of the physical location of a remote device. It refers to the physical location itself.
