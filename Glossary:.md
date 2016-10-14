@@ -43,3 +43,7 @@ USE CASE
 **GPS** Global Positioning System make it possible for people with ground receivers to pinpoint their geographic location. The application is able to use their current Geo-location to help in setting the Location.
 
 **Geo-location** Geolocation is the wireless detection of the physical location of a remote device. It refers to the physical location itself.
+
+**Offline** A User is not connected to any network when user uses the Application.
+
+**Online** A User is connected to any network when user uses the Application.
