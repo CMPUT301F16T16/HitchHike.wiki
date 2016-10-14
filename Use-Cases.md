@@ -175,58 +175,116 @@ References
 
       US 01.04.01 - As a rider, I want to cancel requests.
       
+----------------------------------------------------------
       
       
 **Use Case 6**
+
 Name: Cancel GetRide Confirmed Request
+
 Actor: Rider
+
 Goal: To remove an confirmed request
+
 Trigger: Rider no longer requires the ride
+
 Precondition: Request Status is still pending pick up
+
 Postcondition: The GetRide request has been removed. 
-Flow  1) Sys displays the User home page
+
+Flow  
+
+      1) Sys displays the User home page
+
       2) Rider selects a confirmed request to be deleted
+
       3) Sys displays that request will be deleted, prompts for confirmation
+
       4) Rider confirms
+
       5) Sys displays that request has been deleted
+
 Exception
+
       4) Rider declines 
+
       4.1) Return to 1
-References US 01.04.01 - As a rider, I want to cancel requests.      
+
+References 
+
+      US 01.04.01 - As a rider, I want to cancel requests.      
     
-    
+-----------------------------------------------------------    
     
 **Use Case 7**
+
 Name: Browse Requests
+
 Actor: Driver
+
 Goal: To look through requests that are around the Drivers area as per GPS
+
 Trigger: Driver wants to drive someone for money
+
 Precondition: Driver is in the Browse Page
+
 Postcondition: A list of open getRide requests, within a certain radius to the driver is displayed
-Flow  1) Sys prompts Driver to enter keyworkd or geo-location
+
+Flow  
+      
+      1) Sys prompts Driver to enter keyworkd or geo-location
+
       2) Driver enters keyword or geo-location
+
       3) Sys displays open requests, prompting for selection
+
       4) Driver browses the list
-References US 02.01.01 - As a rider or driver, I want to see the status of a request that I am involved in
-           US 04.01.01 - As a driver, I want to browse and search for open requests by geo-location.
-           US 04.02.01 - As a driver, I want to browse and search for open requests by keyword.
+
+References 
+      
+      US 02.01.01 - As a rider or driver, I want to see the status of a request that I am involved in
            
+      US 04.01.01 - As a driver, I want to browse and search for open requests by geo-location.
+           
+      US 04.02.01 - As a driver, I want to browse and search for open requests by keyword.
+           
+----------------------------------------------------
 
 **Use Case 8**
+
 Name: Accept GetRide Requests
+
 Actor: Driver
+
 Goal: To accept a drive request made by the Rider
+
 Trigger: The Driver agrees with the request
+
 Precondition: Driver is browsing open requests
+
 Postcondition: GetRide request is accepted
-Flow  1) Driver selects a open request to view
+
+Flow  
+
+      1) Driver selects a open request to view
+
       2) Sys displays a map of the route from the request and prompts the Driver to accept the request or decline 
+
       3) Driver accepts the request 
+
       4) Sys displays the acceptance of the request and sends a notification to Rider, aleting them that their
+
          GetRide request has been accepted and returns to a list of pending requests
-References US 01.03.01 - As a rider, I want to be notified if my request is accepted.
-           US 05.01.01 - As a driver, I want to accept a request I agree with and accept that offered payment upon completion.
-           US 05.02.01 - As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
+
+References 
+
+      US 01.03.01 - As a rider, I want to be notified if my request is accepted.
+      
+      US 05.01.01 - As a driver, I want to accept a request I agree with and accept that offered payment upon completion.
+           
+      US 05.02.01 - As a driver, I want to view a list of things I have accepted that are pending, each request with its      
+
+      description, and locations.
            US 05.03.01 - As a driver, I want to see if my acceptance was accepted.
            US 10.02.01 - As a driver, I want to view start and end geo locations on a map for a request.
            US 08.04.01 - As a driver, I want to accept requests that will be sent once I get connectivity again.
