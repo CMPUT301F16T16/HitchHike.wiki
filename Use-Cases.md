@@ -49,13 +49,16 @@ Precondition: User has an account
 
 Postcondition: They have logged in and are able to complete other tasks
 
-Flow  1) Sys prompts user to enter username and password
+Flow  
+
+      1) Sys prompts user to enter username and password
 
       2) User submits username and password
 
       3) Sys grants accept to User account
 
 Exceptions
+      
       3) If Sys does not grant access
 
       3.1) Sys displays error of incorrect password or username
@@ -78,7 +81,8 @@ Precondition: Rider does not have a ride
 
 Postcondition: The request is now almost complete, awaiting submission 
 
-Flow  1) Sys prompts Rider to enter a request
+Flow  
+      1) Sys prompts Rider to enter a request
 
       2) Rider enters a request between two locations
 
@@ -90,7 +94,9 @@ Flow  1) Sys prompts Rider to enter a request
 
       5) Sys displays the route between the two locations specified on the map
 
-References US 01.01.01 - As a rider, I want to request rides between two locations.
+References 
+           
+           US 01.01.01 - As a rider, I want to request rides between two locations.
 
            US 01.06.01 - As a rider, I want an estimate of a fair fare to offer to drivers.
 
@@ -110,18 +116,22 @@ Precondition: A GetRide request has been created and has not been submited
 
 Postcondition: The request is now available for drivers to browse and accept
 
-Flow  1) Sys prompts Rider to to submit the request
+Flow  
+      1) Sys prompts Rider to to submit the request
 
       2) Rider submits the request
 
       3) Sys displays that the request has been added
 
 Exception 
+
       2) Rider does not submit request
 
       2.1) Returns to Use Case Create GetRide Request, to continue editing
 
-References US 01.02.01 - As a rider, I want to see current requests I have open.
+References 
+ 
+           US 01.02.01 - As a rider, I want to see current requests I have open.
 
            US 08.02.01 - As a rider, I want to see requests that I have made while offline.
 
@@ -130,21 +140,40 @@ References US 01.02.01 - As a rider, I want to see current requests I have open.
 ----------------------------------------------------------------
 
 **Use Case 5**
+
 Name: Cancel GetRide Pending Request
+
 Actor: Rider
+
 Goal: To remove an open request
+
 Trigger: Rider no longer requires the request to be accepted
+
 Precondition: User is on the Requests Status Page and the request they wish to delete exists
+
 Postcondition: The GetRide request has been removed. 
-Flow  1) Sys lists open request 
+
+Flow  
+
+      1) Sys lists open request 
+
       2) Rider browses and selects request
+
       3) Sys displays that request will be deleted, prompts for confirmation
+
       4) Rider confirms
-      Sys displays that request has been deleted
+
+      5) Sys displays that request has been deleted
+
 Exception
+
       4) Rider declines 
+
       4.1) returns to 1    
-References US 01.04.01 - As a rider, I want to cancel requests.
+
+References 
+
+      US 01.04.01 - As a rider, I want to cancel requests.
       
       
       
