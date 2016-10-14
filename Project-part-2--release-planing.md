@@ -1,4 +1,5 @@
-What Each Group Member is Expected to Do
+What Each Group Member is Expected to Do  
+
 **Leo**: Test cases
 
 **Willy**: User Interface Mockup and Storyboard
