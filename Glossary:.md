@@ -12,6 +12,9 @@ RUBRIC SPECIFICATION:
 * Clear glossary
 * External references
 
+--------------------------------------
+* Use Case
+
 ---------------------------------------
 **User** One who uses the application, a user can either be a Rider or a Driver  
 
