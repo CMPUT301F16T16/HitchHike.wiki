@@ -15,9 +15,16 @@ RUBRIC SPECIFICATION:
 --------------------------------------
 USE CASE
 --------------------------------------
+**Actor** List the primary actors
 
+**Trigger** The action upon the system that starts the use case
 
----------------------------------------
+**Precondition** What needs to be in place before this use case execute
+
+**Postcondition** How will the system have changed as a result of this use case
+
+**Exceptions** A list of things that could go wrong and how the system responds
+
 **User** One who uses the application, a user can either be a Rider or a Driver  
 
 **Rider** One who uses the application and requests rides from one location to another  
