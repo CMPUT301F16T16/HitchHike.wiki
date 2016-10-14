@@ -1,19 +1,34 @@
 **Use Case 1**
 Name: Create User Account
+
 Actor: User
+
 Trigger: User wants to create their own account
+
 Precondition: User does not have an account
+
 Postcondition: They are able to access various tasks that would be impossible without creating an account
+
 Flow  1) Sys promps user to enter a Username, Password, First and Last name and whether or not the use is 
+
           a Rider, Driver or both
+
       2) User submits the information required
+
       3) System will save user information to the database and redirect the user to their new User Page
+
 Exceptions
+
       3) If sys does not save the user information or redirect the user
+
       3.1) Sys displays error of either incompatible password, not a unique username
+
       3.2) Returns to 1
+
 References US 03.01.01 - As a user, I want a profile with a unique username and my contact information.
            
+---------------------------------------------------------------------------
+
 
 **Use Case 2**    
 Name: Login
@@ -49,7 +64,7 @@ References US 01.01.01 - As a rider, I want to request rides between two locatio
            US 10.01.01 - As a rider, I want to specify a start and end geo locations on a map for a request.
 
 
-**Use Case 4 **
+**Use Case 4**
 Name: Submit GetRide Request
 Actor: Rider
 Goal: To submit the drive request that was created
@@ -66,7 +81,7 @@ References US 01.02.01 - As a rider, I want to see current requests I have open.
            US 08.03.01 - As a rider, I want to make requests that will be sent once I get connectivity again.
 
 
-**Use Case 5 **
+**Use Case 5**
 Name: Cancel GetRide Pending Request
 Actor: Rider
 Goal: To remove an open request
@@ -85,7 +100,7 @@ References US 01.04.01 - As a rider, I want to cancel requests.
       
       
       
-**Use Case 6 **
+**Use Case 6**
 Name: Cancel GetRide Confirmed Request
 Actor: Rider
 Goal: To remove an confirmed request
@@ -120,7 +135,7 @@ References US 02.01.01 - As a rider or driver, I want to see the status of a req
            US 04.02.01 - As a driver, I want to browse and search for open requests by keyword.
            
 
-**Use Case 8 **
+**Use Case 8**
 Name: Accept GetRide Requests
 Actor: Driver
 Goal: To accept a drive request made by the Rider
@@ -142,7 +157,7 @@ References US 01.03.01 - As a rider, I want to be notified if my request is acce
            
            
            
-**Use Case 9 **
+**Use Case 9**
 Name: Accept Driver
 Actor: Rider
 Goal: To choose one Driver from a list of Driver that have responded to a single request
