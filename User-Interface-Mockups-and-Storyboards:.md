@@ -19,5 +19,5 @@ RUBRIC SPECIFICATION:
 
 
 --------------------------------------
-LOOK AT STORYBOARD [HERE](HitchHike/docs/Storyboard.pdf)
+LOOK AT STORYBOARD [HERE](https://github.com/CMPUT301F16T16/HitchHike/blob/master/docs/Storyboard.pdf)
 --------------------------------------
