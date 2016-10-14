@@ -1,9 +1,9 @@
-UI Mockup Design: https://www.fluidui.com
+UI Mockup Design: Adobe XD (Adobe Experience Design CC)
 
 -------------------------------------
 User Interface Mockup and Storyboard:
 -------------------------------------
-1. Diagram the layout of your main user interface and major dialouges with:
+1. Diagram the layout of your main user interface and major dialoges with:
     * comments describing important elements
     * provide one storyboard sequence for a non-trivial but coherent scenario of using your application with:
     * transitions between different states of the user interface
