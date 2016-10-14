@@ -1,6 +1,6 @@
 **Leo**: Test cases
 
-**Willy**: Storyboard
+**Willy**: User Interface Mockup and Storyboard
 
 **Victora**: use cases
 
