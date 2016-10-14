@@ -4,6 +4,6 @@
 
 **Victora**: use cases
 
-**Roy**: use case, Glossary and wiki
+**Roy**: part of use case, Glossary and wiki
 
 **Angus**: Test cases
