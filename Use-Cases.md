@@ -96,11 +96,11 @@ Flow
 
 References 
            
-           US 01.01.01 - As a rider, I want to request rides between two locations.
+      US 01.01.01 - As a rider, I want to request rides between two locations.
 
-           US 01.06.01 - As a rider, I want an estimate of a fair fare to offer to drivers.
+      US 01.06.01 - As a rider, I want an estimate of a fair fare to offer to drivers.
 
-           US 10.01.01 - As a rider, I want to specify a start and end geo locations on a map for a request.
+      US 10.01.01 - As a rider, I want to specify a start and end geo locations on a map for a request.
 
 ------------------------------------------------------------------------------
 
@@ -131,11 +131,11 @@ Exception
 
 References 
  
-           US 01.02.01 - As a rider, I want to see current requests I have open.
+      US 01.02.01 - As a rider, I want to see current requests I have open.
 
-           US 08.02.01 - As a rider, I want to see requests that I have made while offline.
+      US 08.02.01 - As a rider, I want to see requests that I have made while offline.
 
-           US 08.03.01 - As a rider, I want to make requests that will be sent once I get connectivity again.
+      US 08.03.01 - As a rider, I want to make requests that will be sent once I get connectivity again.
 
 ----------------------------------------------------------------
 
