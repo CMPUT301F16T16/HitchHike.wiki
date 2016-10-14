@@ -13,7 +13,7 @@ RUBRIC SPECIFICATION:
 * External references
 
 --------------------------------------
-* Use Case
+USE CASE
 
 ---------------------------------------
 **User** One who uses the application, a user can either be a Rider or a Driver  
