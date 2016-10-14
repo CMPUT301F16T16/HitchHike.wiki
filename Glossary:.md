@@ -36,8 +36,14 @@ USE CASE
 
 **Driver** One who uses the application and drives the Rider from one location to the next  
 
-**Requests** The Rider asking for a ride from a Driver
-
 **Fare** The price of the ride in which the Driver and Rider both agree on
 
+**Requests** The Rider asking for a ride from a Driver
 
+**GPS** Global Positioning System make it possible for people with ground receivers to pinpoint their geographic location. 
+
+The application is able to use their current Geo-location to help in setting the Location.
+
+**Geo-location** Geolocation is the wireless detection of the physical location of a remote device. It refers to the 
+
+physical location itself.
