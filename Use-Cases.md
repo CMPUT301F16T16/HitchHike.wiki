@@ -285,87 +285,179 @@ References
       US 05.02.01 - As a driver, I want to view a list of things I have accepted that are pending, each request with its      
 
       description, and locations.
-           US 05.03.01 - As a driver, I want to see if my acceptance was accepted.
-           US 10.02.01 - As a driver, I want to view start and end geo locations on a map for a request.
-           US 08.04.01 - As a driver, I want to accept requests that will be sent once I get connectivity again.
-           US 08.01.01 - As an driver, I want to see requests that I already accepted while offline.
            
+     US 05.03.01 - As a driver, I want to see if my acceptance was accepted.
+      
+     US 10.02.01 - As a driver, I want to view start and end geo locations on a map for a request.
            
+     US 08.04.01 - As a driver, I want to accept requests that will be sent once I get connectivity again.
+     
+     US 08.01.01 - As an driver, I want to see requests that I already accepted while offline.
+           
+------------------------------------------------------------------------           
            
 **Use Case 9**
-Name: Accept Driver
-Actor: Rider
-Goal: To choose one Driver from a list of Driver that have responded to a single request
-Trigger: The Rider like the Driver 
-Precondition: At least one Driver has responded to the request
-Postcondition: Rider now has a Driver for their GetRide request
-Flow   1) Rider selects a open request 
-       2) Sys displays a list of all the Drivers that have responded to that request
-       3) Rider selects a Driver 
-       4) Sys prompts Rider for Confirmation
-       5) Rider confirms and accepts the Driver
-       6) Sys sends notification to Driver that the offer was accepted
-Exception
-       3) Rider does not select a Driver, because Rider chose the wrong request
-       3.1) Rider returns previous page
-       3.2) Return to 1
-       5) Rider does not confirm the Driver
-       5.1) Return to 3
-References US 03.03.01 - As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
-           US 01.05.01 - As a rider, I want to be able to phone or email the driver who accepted a request.    
-           US 01.08.01 - As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of
-                    acceptances if more than 1 driver accepts simultaneously.
-           US 02.01.01 - As a rider or driver, I want to see the status of a request that I am involved in
-           US 05.04.01 - As a driver, I want to be notified if my ride offer was accepted.
 
+Name: Accept Driver
+
+Actor: Rider
+
+Goal: To choose one Driver from a list of Driver that have responded to a single request
+
+Trigger: The Rider like the Driver 
+
+Precondition: At least one Driver has responded to the request
+
+Postcondition: Rider now has a Driver for their GetRide request
+
+Flow    
+ 
+       1) Rider selects a open request 
+
+       2) Sys displays a list of all the Drivers that have responded to that request
+
+       3) Rider selects a Driver 
+
+       4) Sys prompts Rider for Confirmation
+
+       5) Rider confirms and accepts the Driver
+
+       6) Sys sends notification to Driver that the offer was accepted
+
+Exception
+
+       3) Rider does not select a Driver, because Rider chose the wrong request
+
+       3.1) Rider returns previous page
+
+       3.2) Return to 1
+
+       5) Rider does not confirm the Driver
+
+       5.1) Return to 3
+
+References 
+
+      US 03.03.01 - As a user, I want to, when a username is presented for a thing, retrieve and show its contact 
+
+      information.
+           
+      US 01.05.01 - As a rider, I want to be able to phone or email the driver who accepted a request.    
+           
+      US 01.08.01 - As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of
+                    
+      acceptances if more than 1 driver accepts simultaneously.
+          
+      US 02.01.01 - As a rider or driver, I want to see the status of a request that I am involved in
+           
+      US 05.04.01 - As a driver, I want to be notified if my ride offer was accepted.
+
+------------------------------------------------------------
 
 **Use Case 10**
+
 Name: Completed Drive Request
+
 Actor: Driver
+
 Secondary: Rider
+
 Goal: Driver completed the request
+
 Trigger: Driver wishes to get paid
+
 Precondition: The Rider is not at the final destination
+
 Postcondition: Rider arrives at the destination
-Flow  1) Sys displays request destination and current location are the same prompts Driver to ask if they have arrived
+
+Flow  
+      1) Sys displays request destination and current location are the same prompts Driver to ask if they have arrived
+      
       2) Driver submits completion of request   
+
       3) Sys sends notification to the Rider that they have arrived at their destination
+
       4) Rider recieves arrival confirmatation 
+
 Exceptions
+
       2) Driver does not submit complete of request
+
       2.1) Sys displays error
+
       2.2) returns to 1
-References US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
-           US 05.01.01 - As a driver, I want to accept a request I agree with and accept that offered payment upon completion.
+
+References 
+  
+      US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
+           
+      US 05.01.01 - As a driver, I want to accept a request I agree with and accept that offered payment upon completion.
           
-          
+---------------------------------------------------------------          
+
 **Use Case 11**
+
 Name: Transfer Payment
+
 Actor: Rider
+
 Goal: Driver receives the payement agreed upon
+
 Trigger: When the Rider arivers at the destination
+
 Precondition: Driver submit completion of request
+
 Postcondition: Driver recieves payment
-Flow  1) Sys transfers the payment of funds to Driver and Displays that the transaction was completed 
-Exception 1) Sys fails to transfer funds to Driver
-          1.1) Sys displays error
-          1.2) Return to Use Case 9: Completed Drive Request
-References US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
+
+Flow  
+
+      1) Sys transfers the payment of funds to Driver and Displays that the transaction was completed 
+Exception 
+    
+      1) Sys fails to transfer funds to Driver
+         
+      1.1) Sys displays error
+          
+      1.2) Return to Use Case 9: Completed Drive Request
+
+References
+
+      US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
       
-      
+----------------------------------------------------      
+
 **Use Case 12**
+
 Name: Edit User Account
+
 Actor: User
+
 Goal: Modify user account
+
 Trigger: Details of User account have changed
+
 Precondition: Must have a user account
+
 Postcondition: User account is up to date
-Flow  1) User selects the edit user action 
+
+Flow  
+
+      1) User selects the edit user action 
+
       2) System displays account information
+
       3) User submits account information
+
       4) System saves the information and displays that the User account information has been updated   
+
 Exception
+
       4) System does not save information
+
       4.1) System display error mesage of either empty fields or incomplete fields
+
       4.2) return to 1
-References US 03.02.01 - As a user, I want to edit the contact information in my profile.
+
+References 
+
+     US 03.02.01 - As a user, I want to edit the contact information in my profile.
