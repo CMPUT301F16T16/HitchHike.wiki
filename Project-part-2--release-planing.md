@@ -1,9 +1,9 @@
-Leo:Test cases
+**Leo**: Test cases
 
-Willy: Storyboard
+**Willy**: Storyboard
 
-Victora: use cases
+**Victora**: use cases
 
-Roy: use case, Glossary and wiki
+**Roy**: use case, Glossary and wiki
 
-Angus:Test cases
+**Angus**: Test cases
