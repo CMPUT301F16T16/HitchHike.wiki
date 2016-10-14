@@ -32,6 +32,7 @@ References US 03.01.01 - As a user, I want a profile with a unique username and 
 
 
 **Use Case 2**    
+
 Name: Login
 
 Actor: User
@@ -60,6 +61,7 @@ Exceptions
 ---------------------------------------------------------------- 
  
 **Use Case 3**
+
 Name: Create GetRide Request
 
 Actor: Rider 
@@ -93,6 +95,7 @@ References US 01.01.01 - As a rider, I want to request rides between two locatio
 ------------------------------------------------------------------------------
 
 **Use Case 4**
+
 Name: Submit GetRide Request
 
 Actor: Rider
