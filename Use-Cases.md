@@ -28,7 +28,9 @@ Exceptions
 
       3.2) Returns to 1
 
-References US 03.01.01 - As a user, I want a profile with a unique username and my contact information.
+References 
+
+      US 03.01.01 - As a user, I want a profile with a unique username and my contact information.
            
 ---------------------------------------------------------------------------
 
