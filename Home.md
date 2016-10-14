@@ -9,7 +9,7 @@ DUE: FRIDAY, OCTOBER 15th
 
 ====================================
 PLAN:
-### 1. Use Cases
+### 1. Test Cases
 ### 2. Test Cases
 ### 3. Storyboarding + UI mockup
 ### 4. Glossary
