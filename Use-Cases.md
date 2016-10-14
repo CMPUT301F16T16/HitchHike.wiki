@@ -32,54 +32,94 @@ References US 03.01.01 - As a user, I want a profile with a unique username and 
 
 **Use Case 2**    
 Name: Login
+
 Actor: User
+
 Goal: Log into user's account
+
 Trigger: User is compeled to view their account 
+
 Precondition: User has an account
+
 Postcondition: They have logged in and are able to complete other tasks
+
 Flow  1) Sys prompts user to enter username and password
+
       2) User submits username and password
+
       3) Sys grants accept to User account
+
 Exceptions
       3) If Sys does not grant access
+
       3.1) Sys displays error of incorrect password or username
+
       3.2) Returns to 1
- 
+
+---------------------------------------------------------------- 
  
 **Use Case 3**
 Name: Create GetRide Request
+
 Actor: Rider 
+
 Goal: To create a request to get a ride  
+
 Trigger: Rider needs a ride
+
 Precondition: Rider does not have a ride
+
 Postcondition: The request is now almost complete, awaiting submission 
+
 Flow  1) Sys prompts Rider to enter a request
+
       2) Rider enters a request between two locations
+
       3) Sys calculates the the fare in accordance to the distance between the two locations requested
+
           and displays the estimated amount
+
       4) Rider enters a fare price, could be the estimated price
+
       5) Sys displays the route between the two locations specified on the map
+
 References US 01.01.01 - As a rider, I want to request rides between two locations.
+
            US 01.06.01 - As a rider, I want an estimate of a fair fare to offer to drivers.
+
            US 10.01.01 - As a rider, I want to specify a start and end geo locations on a map for a request.
 
+------------------------------------------------------------------------------
 
 **Use Case 4**
 Name: Submit GetRide Request
+
 Actor: Rider
+
 Goal: To submit the drive request that was created
+
 Precondition: A GetRide request has been created and has not been submited
+
 Postcondition: The request is now available for drivers to browse and accept
+
 Flow  1) Sys prompts Rider to to submit the request
+
       2) Rider submits the request
+
       3) Sys displays that the request has been added
+
 Exception 
       2) Rider does not submit request
+
       2.1) Returns to Use Case Create GetRide Request, to continue editing
+
 References US 01.02.01 - As a rider, I want to see current requests I have open.
+
            US 08.02.01 - As a rider, I want to see requests that I have made while offline.
+
            US 08.03.01 - As a rider, I want to make requests that will be sent once I get connectivity again.
 
+----------------------------------------------------------------
 
 **Use Case 5**
 Name: Cancel GetRide Pending Request
