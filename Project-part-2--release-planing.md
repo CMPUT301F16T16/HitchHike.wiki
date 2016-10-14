@@ -4,7 +4,7 @@ What Each Group Member is Expected to Do
 
 **Willy**: User Interface Mockup and Storyboard
 
-**Victoria**: use cases
+**Victoria**: Use cases, Glossary, Release Planning
 
 **Roy**: use case, Glossary and wiki
 
