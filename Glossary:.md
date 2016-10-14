@@ -49,3 +49,5 @@ Reference: http://pmblog.accompa.com/2009/10/08/use-case-template-example-requir
 **Offline** A User is not connected to any network when user uses the Application.
 
 **Online** A User is connected to any network when user uses the Application.
+
+Reference: http://whatis.techtarget.com/definition
