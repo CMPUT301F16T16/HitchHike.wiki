@@ -1,4 +1,5 @@
 **Use Case 1**
+
 Name: Create User Account
 
 Actor: User
@@ -9,7 +10,7 @@ Precondition: User does not have an account
 
 Postcondition: They are able to access various tasks that would be impossible without creating an account
 
-### Flow  1) Sys promps user to enter a Username, Password, First and Last name and whether or not the use is 
+Flow  1) Sys promps user to enter a Username, Password, First and Last name and whether or not the use is 
 
           a Rider, Driver or both
 
