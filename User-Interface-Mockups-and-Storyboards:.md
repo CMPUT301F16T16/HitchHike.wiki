@@ -16,3 +16,8 @@ RUBRIC SPECIFICATION:
 * UI layouts
 * Covers important use cases
 * Displays understanding of Storyboarding
+
+
+--------------------------------------
+LOOK AT STORYBOARD [HERE](HitchHike/docs/Storyboard.pdf)
+--------------------------------------
