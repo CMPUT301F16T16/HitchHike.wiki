@@ -1,4 +1,4 @@
-October 19th Group Meeting:
+October 19th Group Meeting 3-5pm:
 - Began to discuss project part 3, UML
 - Made a state diagram
 - Came up with a list of classes
