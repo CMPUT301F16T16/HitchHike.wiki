@@ -6,6 +6,7 @@ October 19th Group Meeting 3-5pm:
 - The whole group collaborated on UML concept design, lead by Angus
 - The rest of the team contributed to the discussion
 - Want to clean up the UI (some activities feel too crowded)
+
 We plan to meet on October 20th, before our lab to continue working on the UML. We aim that by the end of Thursday we will have completed the UML portion of the Project. We also aim to receive feedback from out TA and make a plan for who does what with addressing the concerns of project P2. 
 
 PS ANGUS will add the images/notes from the meeting
