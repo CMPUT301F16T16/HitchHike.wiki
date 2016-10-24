@@ -135,7 +135,6 @@ References
 
       US 08.02.01 - As a rider, I want to see requests that I have made while offline.
 
-      US 08.03.01 - As a rider, I want to make requests that will be sent once I get connectivity again.
 
 ----------------------------------------------------------------
 
@@ -289,8 +288,6 @@ References
      US 05.03.01 - As a driver, I want to see if my acceptance was accepted.
       
      US 10.02.01 - As a driver, I want to view start and end geo locations on a map for a request.
-           
-     US 08.04.01 - As a driver, I want to accept requests that will be sent once I get connectivity again.
      
      US 08.01.01 - As an driver, I want to see requests that I already accepted while offline.
            
@@ -454,10 +451,69 @@ Exception
 
       4) System does not save information
 
-      4.1) System display error mesage of either empty fields or incomplete fields
+      4.1) System display error message of either empty fields or incomplete fields
 
       4.2) return to 1
 
 References 
 
      US 03.02.01 - As a user, I want to edit the contact information in my profile.
+
+-----------------------------------------------------------------------------------
+
+**Use Case 13**
+
+Name: Offline Make Request
+
+Actor: Rider
+
+Goal: To create a getRide request that will be sent once wifi is connected
+
+Trigger: Rider needs a ride
+
+Precondition: Use Case #3 "Create getRide Request"
+
+Postcondition: The request will remain unseen by any Drivers until they get connectivity again
+
+Flow  
+
+      1) Rider submits the request
+      
+      2) Sys displays that the request will be added once reconnected to a network
+
+
+
+References 
+
+      US 08.03.01 - As a rider, I want to make requests that will be sent once I get connectivity again.
+
+-----------------------------------------------------------------------------------
+
+**Use Case 14**
+
+Name: Offline Accept Request
+
+Actor: Driver
+
+Goal: To accept a request while offline, and once reconnected to a network a notification will be sent to the Rider
+
+Trigger: Driver is browsing requests
+
+Precondition: Driver is browsing open requests
+
+Postcondition: Notification of acceptance will not be sent until connected to a network again
+
+Flow  
+
+       1) Driver selects a open request to view
+
+       2) Sys displays a map of the route from the request and prompts the Driver to accept the request or decline 
+
+       3) Driver accepts the request 
+
+       4) Sys displays the acceptance of the request and displays that a notification will be sent to Rider once connected to a network again
+
+References 
+
+      US 08.04.01 - As a driver, I want to accept requests that will be sent once I get connectivity again.
+
