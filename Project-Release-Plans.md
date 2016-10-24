@@ -11,6 +11,7 @@
 | P5       | Nov 28 |       |     |     |          |       |
                     
 [Project 5] Project Presentation will be done as a group
+
 [Project 5] Video Demo will be done as a group
 
 Plans are subject to change
