@@ -31,6 +31,9 @@ Exceptions
 References 
 
       US 03.01.01 - As a user, I want a profile with a unique username and my contact information.
+
+      Test Case: testSetUserName(), testSetUserPassword(), testSetUserType() FROM UserTest
+
            
 ---------------------------------------------------------------------------
 
@@ -43,7 +46,7 @@ Actor: User
 
 Goal: Log into user's account
 
-Trigger: User is compeled to view their account 
+Trigger: User is compelled to view their account 
 
 Precondition: User has an account
 
@@ -64,6 +67,12 @@ Exceptions
       3.1) Sys displays error of incorrect password or username
 
       3.2) Returns to 1
+
+References
+
+      US 03.01.01 - As a user, I want a profile with a unique username and my contact information. (This Use Case is the beginning of the application)
+
+      Test Case: testGetUserName(), testGetUserPassword() FROM UserTest
 
 ---------------------------------------------------------------- 
  
@@ -102,6 +111,8 @@ References
 
       US 10.01.01 - As a rider, I want to specify a start and end geo locations on a map for a request.
 
+      Test Case: testSetRequestID() FROM RequestTest
+
 ------------------------------------------------------------------------------
 
 **Use Case 4**
@@ -134,6 +145,8 @@ References
       US 01.02.01 - As a rider, I want to see current requests I have open.
 
       US 08.02.01 - As a rider, I want to see requests that I have made while offline.
+
+      Test Case: testAdd() FROM RequestListTest
 
 
 ----------------------------------------------------------------
@@ -174,6 +187,7 @@ References
 
       US 01.04.01 - As a rider, I want to cancel requests.
       
+      Test Case: testDelete() FROM RequestListTest
 ----------------------------------------------------------
       
       
@@ -211,7 +225,9 @@ Exception
 
 References 
 
-      US 01.04.01 - As a rider, I want to cancel requests.      
+      US 01.04.01 - As a rider, I want to cancel requests.
+
+      Test Case: testDelete() FROM RequestListTest      
     
 -----------------------------------------------------------    
     
@@ -246,6 +262,8 @@ References
       US 04.01.01 - As a driver, I want to browse and search for open requests by geo-location.
            
       US 04.02.01 - As a driver, I want to browse and search for open requests by keyword.
+
+      Test Case: testGetRequest() FROM RequestTestList
            
 ----------------------------------------------------
 
@@ -290,6 +308,8 @@ References
      US 10.02.01 - As a driver, I want to view start and end geo locations on a map for a request.
      
      US 08.01.01 - As an driver, I want to see requests that I already accepted while offline.
+
+     Test Case: testDriverAcceptsRequest() FROM RequestTest
            
 ------------------------------------------------------------------------           
            
@@ -349,6 +369,8 @@ References
            
       US 05.04.01 - As a driver, I want to be notified if my ride offer was accepted.
 
+      Test Case: testAcceptDriver() FROM RequestTest
+
 ------------------------------------------------------------
 
 **Use Case 10**
@@ -389,6 +411,9 @@ References
       US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
            
       US 05.01.01 - As a driver, I want to accept a request I agree with and accept that offered payment upon completion.
+
+      Test Case: testAcceptDriver() FROM RequestTest
+                 testDelete() FROM RequestListTest
           
 ---------------------------------------------------------------          
 
@@ -420,6 +445,8 @@ Exception
 References
 
       US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
+
+      Test Case: testGetFare() FROM FareTest (To be revised later maybe)
       
 ----------------------------------------------------      
 
@@ -458,6 +485,8 @@ Exception
 References 
 
      US 03.02.01 - As a user, I want to edit the contact information in my profile.
+     
+     Test Case: testSetUserFirstName(), testSetUserLastName(), testSetUserPhoneNumber() FROM UserTest
 
 -----------------------------------------------------------------------------------
 
