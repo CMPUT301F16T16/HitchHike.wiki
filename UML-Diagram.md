@@ -1,1 +1,1 @@
-The UML diagram can be accessed here:
+The UML diagram can be accessed [HERE](https://github.com/CMPUT301F16T16/HitchHike/blob/master/docs/Project%203%20UML.pdf)
