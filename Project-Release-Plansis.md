@@ -1,4 +1,4 @@
-P# END is what was actually done by the end of the due date.
+P# END represents what was actually done by the end of the due date.
 
 | Project #| Week Of| Angus | Leo | Roy | Victoria | Willy |
 |:--------:|--------|-------|-----|-----|----------|-------|
