@@ -10,7 +10,7 @@ P# END represents what was actually done by the end of the due date.
 |P4        | Nov 3. |US01.01.01 US01.02.01 US01.03.01  US01.08.01 |US02.01.01 US03.01.01 |US10.01.01 US10.02.01| US01.04.01 US01.05.01 US01.07.01 US01.06.01| US03.02.01 US03.03.01 |
 |P4          | Nov 7. |UML FIX MULTIPLICITIES Code Documentation|Code Documentation|Code Documentation|Code Documentation|Code Documentation| 
 |P4 |Nov 14.|Request, Elastic Search|Log in/Sign up, Elastic Search|Fare, Location, Elastice Search|Browse request, Accept Request, Elastic Search|Driver, Rider, Elastic Search|
-|          | Nov 21.|Code Base of Prototype, Code Documentation|Code Documentation|Requirement Specification|Code Base of Prototype, test cases|Code Base of Prototype, Object Oriented Design|
+|P4        | Nov 21.|Code Base of Prototype, Code Documentation|Code Documentation|Requirement Specification|Code Base of Prototype, test cases|Code Base of Prototype, Object Oriented Design|
 | P4   END  |        |       |   Revised Release Plan Format.   |       |        |       |
 | P5       | Nov 28. |       |     |     |          |       |
 | P5   END  |         |      |      |       |        |       |
