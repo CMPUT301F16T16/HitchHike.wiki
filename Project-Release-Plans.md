@@ -12,9 +12,8 @@ P# END represents what was actually done by the end of the due date.
 |P4          | Nov 21. |UML FIX MULTIPLICITIES Code Documentation|Code Documentation|Code Documentation|Code Documentation|Code Documentation| 
 | P4   END  |   All Assigned Tasks      |   All Assigned Tasks     |   All Assigned Tasks    |   All Assigned Tasks     |        |   All Assigned Tasks     |
 | P5       | Nov 21. | US 08.01.01, US 08.02.01 | US 05.01.01,US 05.02.01| US 05.03.01, US 05.04.01| US 04.01.01 US 04.02.01    | US 08.03.01 US 08.04.01      |
-| P5       | Nov 28. |       |     |     |          |       |
-| P5       | Nov 28. |       |     |     |          |       |
-
+| P5       | Nov 28. |  Offline  | Driver    | Driver     | Searching  |  Offline     |
+| P5       | Nov 28. |Reuse Statement, Release Planning|Object Oriented Design|Code base of prototype|Code base of prototype, test cases|Reuse Statement, Object Oriented Design|
 | P5   END  |         |      |      |       |        |       |
                     
 [Project 5] Project Presentation will be done as a group
