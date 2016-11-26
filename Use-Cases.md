@@ -247,13 +247,21 @@ Postcondition: A list of open getRide requests, within a certain radius to the d
 
 Flow  
       
-      1) Sys prompts Driver to enter keyworkd or geo-location
+      1) Sys prompts Driver to enter keyword or geo-location or address
 
       2) Driver enters keyword or geo-location
 
       3) Sys displays open requests, prompting for selection
 
       4) Driver browses the list
+
+Exception
+
+      4) Driver can filter the request by specifying a price per KM or price
+    
+      4.1) Sys displays new set of open request based on the constraints, prompting for selection
+ 
+      4.2) return to 4 in main flow
 
 References 
       
@@ -262,6 +270,10 @@ References
       US 04.01.01 - As a driver, I want to browse and search for open requests by geo-location.
            
       US 04.02.01 - As a driver, I want to browse and search for open requests by keyword.
+
+      US 04.05.01 - As a driver, I should be able to search by address or nearby an address. 
+
+      US 04.03.01 - As a driver, I should be able filter request searches by price per KM and price.
 
       Test Case: testGetRequest() FROM RequestTestList
            
@@ -289,7 +301,7 @@ Flow
 
       3) Driver accepts the request 
 
-      4) Sys displays the acceptance of the request and sends a notification to Rider, aleting them that their
+      4) Sys displays the acceptance of the request and sends a notification to Rider, alerting them that their
 
          GetRide request has been accepted and returns to a list of pending requests
 
@@ -308,6 +320,8 @@ References
      US 10.02.01 - As a driver, I want to view start and end geo locations on a map for a request.
      
      US 08.01.01 - As an driver, I want to see requests that I already accepted while offline.
+
+     US 04.04.01 - As a driver, I should be able to see the addresses of the requests.
 
      Test Case: testDriverAcceptsRequest() FROM RequestTest
            
@@ -368,6 +382,8 @@ References
       US 02.01.01 - As a rider or driver, I want to see the status of a request that I am involved in
            
       US 05.04.01 - As a driver, I want to be notified if my ride offer was accepted.
+
+      US 1.09.01 - As a rider, I should see a description of the driver's vehicle.
 
       Test Case: testAcceptDriver() FROM RequestTest
 
@@ -475,7 +491,8 @@ Flow
       4) System saves the information and displays that the User account information has been updated   
 
 Exception
-
+      3) If the user is a driver, they have an extra field to enter Car details, such as year, model, make
+      
       4) System does not save information
 
       4.1) System display error message of either empty fields or incomplete fields
@@ -485,6 +502,7 @@ Exception
 References 
 
      US 03.02.01 - As a user, I want to edit the contact information in my profile.
+     US 03.04.01 - As a driver, in my profile I can provide details about the vehicle I drive.
      
      Test Case: testSetUserFirstName(), testSetUserLastName(), testSetUserPhoneNumber() FROM UserTest
 
