@@ -33,6 +33,8 @@ References
       US 03.01.01 - As a user, I want a profile with a unique username and my contact information.
 
       Test Case: testSetUserName(), testSetUserPassword(), testSetUserType() FROM UserTest
+                 testRequestLocation() FROM RequestTest
+
 
            
 ---------------------------------------------------------------------------
