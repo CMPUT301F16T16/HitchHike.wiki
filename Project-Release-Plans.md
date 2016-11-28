@@ -15,13 +15,15 @@ P# END represents what was actually done by the end of the due date.
 | P5       | Nov 25. |  Offline  | Driver    | Driver     | Searching  |  Offline     |
 | P5       | Nov 28. |OOD, Video|Tests|Location|JavaDocs, UML |Java Docs, OOD, |
 | P5   END  |         |      |      |       |        |       |
-                    
+|P6   | FUTURE PLANS| FUTURE PLANS | FUTURE PLANS | FUTURE PLANS | FUTURE PLANS| FUTURE PLANS|
+| P6  |      |  Offline  |   Offline    |   Maps     | Searching  |  Offline     |
+ P6   Review the feedback, Take a look at the use cases we did not complete, work on persistence and OOD      
+
 [Project 5] Project Presentation will be done as a group
 
 [Project 5] Video Demo will be done as a group
 
-| P6  | Review the feedback, Take a look at the use cases we did not complete, work on persistence and OOD      |
-| P6  |      |  Offline  |   Offline    |   Maps     | Searching  |  Offline     |
+
 
 
 Plans are subject to change
