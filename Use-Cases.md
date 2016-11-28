@@ -73,7 +73,7 @@ References
 
       US 03.01.01 - As a user, I want a profile with a unique username and my contact information. (This Use Case is the beginning of the application)
 
-      Test Case: testGetUserName(), FROM UserTest
+      Test Case: testGetUserName(), FROM UserTest, UserProfileEditActivityTest.java, testEditUserContactInformation() )
 
 ---------------------------------------------------------------- 
  
@@ -112,7 +112,7 @@ References
 
       US 10.01.01 - As a rider, I want to specify a start and end geo locations on a map for a request.
 
-      Test Case: testLocationRequest(), testFare(),  FROM RequestTest
+      Test Case: testLocationRequest(), testFare(),  FROM RequestTest, RequestTest.java, testSetStartGeo() and testSetEndGeo()
 
 ------------------------------------------------------------------------------
 
@@ -276,7 +276,7 @@ References
 
       US 04.03.01 - As a driver, I should be able filter request searches by price per KM and price.
 
-      Test Case: testGetRequest() FROM RequestTestList
+      Test Case: testGetRequest() FROM RequestTestList, RequestTest.java, testGetRequestStatus()
            
 ----------------------------------------------------
 
@@ -324,7 +324,7 @@ References
 
      US 04.04.01 - As a driver, I should be able to see the addresses of the requests.
 
-     Test Case: testDriverAcceptsRequest() FROM RequestTest
+     Test Case: testDriverAcceptsRequest() FROM RequestTest, RequestTest.java, testGetRequestStatus(), testGetRequestStatus(), testGetStartGeo(), testGetEndGeo(), testGetStartLocation()
            
 ------------------------------------------------------------------------           
            
@@ -386,7 +386,7 @@ References
 
       US 1.09.01 - As a rider, I should see a description of the driver's vehicle.
 
-      Test Case: testAcceptDriver() FROM RequestTest
+      Test Case: testAcceptDriver() FROM RequestTest, UserListTest.java , testGetuser(), testGetRequestStatus(), UserTest.java, testGetCarDescription()
 
 ------------------------------------------------------------
 
@@ -431,6 +431,8 @@ References
 
       Test Case: testAcceptDriver() FROM RequestTest
                  testDelete() FROM RequestListTest
+                 RequestTest.java, testAcceptedDriver()
+
           
 ---------------------------------------------------------------          
 
@@ -463,7 +465,7 @@ References
 
       US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
 
-      Test Case: testGetFare() FROM FareTest (To be revised later maybe)
+      Test Case: testGetFare() FROM FareTest (To be revised later maybe), RequestTest
       
 ----------------------------------------------------      
 
@@ -505,7 +507,7 @@ References
      US 03.02.01 - As a user, I want to edit the contact information in my profile.
      US 03.04.01 - As a driver, in my profile I can provide details about the vehicle I drive.
      
-     Test Case: testSetUserFirstName(), testSetUserLastName(), testSetUserPhoneNumber() FROM UserTest
+     Test Case: testSetUserFirstName(), testSetUserLastName(), testSetUserPhoneNumber() FROM UserTest, UserProfileEditActivityTest.java , testEditUserContactInformation() , UserTest.java, testSetCarDescription()
 
 -----------------------------------------------------------------------------------
 
