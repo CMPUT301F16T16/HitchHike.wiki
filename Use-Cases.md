@@ -32,8 +32,7 @@ References
 
       US 03.01.01 - As a user, I want a profile with a unique username and my contact information.
 
-      Test Case: testSetUserName(), testSetUserPassword(), testSetUserType() FROM UserTest
-                 testRequestLocation() FROM RequestTest
+      Test Case: testEditUserContactInformation(),  FROM UserProfileEditActivityTest
 
 
            
@@ -74,7 +73,7 @@ References
 
       US 03.01.01 - As a user, I want a profile with a unique username and my contact information. (This Use Case is the beginning of the application)
 
-      Test Case: testGetUserName(), testGetUserPassword() FROM UserTest
+      Test Case: testGetUserName(), FROM UserTest
 
 ---------------------------------------------------------------- 
  
@@ -113,7 +112,7 @@ References
 
       US 10.01.01 - As a rider, I want to specify a start and end geo locations on a map for a request.
 
-      Test Case: testSetRequestID() FROM RequestTest
+      Test Case: testLocationRequest(), testFare(),  FROM RequestTest
 
 ------------------------------------------------------------------------------
 
